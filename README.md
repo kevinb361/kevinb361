@@ -62,24 +62,45 @@ measurements on real hardware: x86, Apple Silicon and Raspberry Pi, depending on
 
 ## Merged upstream
 
-- [trunk-recorder-pro](https://github.com/TrunkRecorder/trunk-recorder-pro): AVX2 copies of the
-  hottest DSP loops ([#293](https://github.com/TrunkRecorder/trunk-recorder-pro/pull/293));
-  one-pass Airspy real-to-IQ conversion, using a group size per code path and measured on Zen 5,
-  Apple M4 Max and Raspberry Pi 4 ([#294](https://github.com/TrunkRecorder/trunk-recorder-pro/pull/294));
-  handling a SoapySDR read of 0 ([#273](https://github.com/TrunkRecorder/trunk-recorder-pro/pull/273));
-  P25 modulation counts ([#274](https://github.com/TrunkRecorder/trunk-recorder-pro/pull/274));
-  a SoapySDR gain tuner ([#275](https://github.com/TrunkRecorder/trunk-recorder-pro/pull/275));
-  dashboard source labels ([#276](https://github.com/TrunkRecorder/trunk-recorder-pro/pull/276));
-  and docs for a radio on another machine through SoapyRemote
-  ([#295](https://github.com/TrunkRecorder/trunk-recorder-pro/pull/295)).
-  [All my trunk-recorder-pro PRs](https://github.com/TrunkRecorder/trunk-recorder-pro/pulls?q=is%3Apr+author%3Akevinb361),
-  including open ones.
+- [trunk-recorder-pro](https://github.com/TrunkRecorder/trunk-recorder-pro), 19 merged:
+  - **Speed:** AVX2 copies of the hottest DSP loops, chosen at run time
+    ([#293](https://github.com/TrunkRecorder/trunk-recorder-pro/pull/293)) and for the
+    multi-symbol detector ([#299](https://github.com/TrunkRecorder/trunk-recorder-pro/pull/299));
+    one-pass Airspy real-to-IQ conversion, measured on Zen 5, Apple M4 Max and Raspberry Pi 4
+    ([#294](https://github.com/TrunkRecorder/trunk-recorder-pro/pull/294)).
+  - **Radios:** a SoapySDR zero-read fix for a radio streaming through SoapyRemote
+    ([#273](https://github.com/TrunkRecorder/trunk-recorder-pro/pull/273)); a SoapySDR gain tuner
+    ([#275](https://github.com/TrunkRecorder/trunk-recorder-pro/pull/275)); P25 modulation counts
+    ([#274](https://github.com/TrunkRecorder/trunk-recorder-pro/pull/274)); dropped samples counted
+    by kind ([#307](https://github.com/TrunkRecorder/trunk-recorder-pro/pull/307)); source settings
+    restored when switching back to a previous kind ([#304](https://github.com/TrunkRecorder/trunk-recorder-pro/pull/304)).
+  - **Web interface:** security fixes for the example pages, imports and Host checks
+    ([#297](https://github.com/TrunkRecorder/trunk-recorder-pro/pull/297)); IPv6 listening
+    ([#298](https://github.com/TrunkRecorder/trunk-recorder-pro/pull/298)); finding calls by radio
+    and signal ([#303](https://github.com/TrunkRecorder/trunk-recorder-pro/pull/303)); gzipped,
+    cacheable dashboard files ([#311](https://github.com/TrunkRecorder/trunk-recorder-pro/pull/311));
+    clearer source labels ([#276](https://github.com/TrunkRecorder/trunk-recorder-pro/pull/276)).
+  - **Docs:** a radio on another machine through SoapyRemote
+    ([#295](https://github.com/TrunkRecorder/trunk-recorder-pro/pull/295)), keeping the web
+    interface off the internet ([#314](https://github.com/TrunkRecorder/trunk-recorder-pro/pull/314)),
+    Raspberry Pi memory and SD-card settings
+    ([#312](https://github.com/TrunkRecorder/trunk-recorder-pro/pull/312),
+    [#313](https://github.com/TrunkRecorder/trunk-recorder-pro/pull/313)), clock fixes
+    ([#309](https://github.com/TrunkRecorder/trunk-recorder-pro/pull/309)) and an agent guide
+    ([#308](https://github.com/TrunkRecorder/trunk-recorder-pro/pull/308)).
+  - [All my trunk-recorder-pro PRs](https://github.com/TrunkRecorder/trunk-recorder-pro/pulls?q=is%3Apr+author%3Akevinb361),
+    including open ones.
 - [club-3090](https://github.com/noonghunna/club-3090): restore pre-sweep power limits after a
   sweep ([#699](https://github.com/noonghunna/club-3090/pull/699)).
 - [pi-fabric](https://github.com/fabric-runtime/pi-fabric): opt-in Claude session persistence
   ([#179](https://github.com/fabric-runtime/pi-fabric/pull/179)).
 - [bpctl-silicom](https://github.com/ddos-mitigator/bpctl-silicom): make the DKMS source install
   idempotent ([#1](https://github.com/ddos-mitigator/bpctl-silicom/pull/1)).
+
+**OpenRig**, the platform my agent team runs on: I report bugs with reproductions, and the
+handover bug in [#4340](https://github.com/mvschwarz/openrig/issues/4340) is fixed upstream.
+[My OpenRig pull requests](https://github.com/mvschwarz/openrig/pulls?q=is%3Apr+author%3Akevinb361)
+are open.
 
 ## How I build
 
