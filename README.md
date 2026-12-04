@@ -99,8 +99,12 @@ measurements on real hardware: x86, Apple Silicon and Raspberry Pi, depending on
 
 **OpenRig**, the platform my agent team runs on: I report bugs with reproductions, and the
 handover bug in [#4340](https://github.com/mvschwarz/openrig/issues/4340) is fixed upstream.
-[My OpenRig pull requests](https://github.com/mvschwarz/openrig/pulls?q=is%3Apr+author%3Akevinb361)
-are open.
+Three of my pull requests are merged: the daemon entry now answers `--help` and `--version`
+([#4338](https://github.com/mvschwarz/openrig/pull/4338)), the handover skill says what a handover
+returns to pending ([#4339](https://github.com/mvschwarz/openrig/pull/4339)), and the `/healthz`
+field table says what the event-loop figures cover
+([#4402](https://github.com/mvschwarz/openrig/pull/4402)).
+[All my OpenRig pull requests](https://github.com/mvschwarz/openrig/pulls?q=is%3Apr+author%3Akevinb361).
 
 ## How I build
 
