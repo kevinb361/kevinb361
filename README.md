@@ -19,7 +19,9 @@ The agents run as a standing team on [OpenRig](https://github.com/mvschwarz/open
 My recent pull requests say when they were written with AI assistance, and the older ones were
 built the same way.
 
-**Local AI.** I also run open-weight models at home on two RTX 3090s and an RTX 4090, and I'm
+## Local AI, build and test
+
+**Local AI.** I run open-weight models at home on two RTX 3090s and an RTX 4090, and I'm
 working out where local models are good enough and where they fall short, task by task. They also
 run my self-hosted assistant and speech tools.
 
@@ -56,7 +58,7 @@ measurements on real hardware: x86, Apple Silicon and Raspberry Pi, depending on
 - [vllm-tune](https://github.com/kevinb361/vllm-tune) turns local vLLM tuning into reproducible
   benchmark evidence.
 - [saga](https://github.com/kevinb361/saga): a lean files-of-record toolbox for AI-assisted
-  operations and coding.
+  coding.
 - [pi-tmux-job](https://github.com/kevinb361/pi-tmux-job): observable tmux jobs for the Pi coding
   agent.
 
@@ -88,8 +90,7 @@ measurements on real hardware: x86, Apple Silicon and Raspberry Pi, depending on
     [#313](https://github.com/TrunkRecorder/trunk-recorder-pro/pull/313)), clock fixes
     ([#309](https://github.com/TrunkRecorder/trunk-recorder-pro/pull/309)) and an agent guide
     ([#308](https://github.com/TrunkRecorder/trunk-recorder-pro/pull/308)).
-  - [All my trunk-recorder-pro PRs](https://github.com/TrunkRecorder/trunk-recorder-pro/pulls?q=is%3Apr+author%3Akevinb361),
-    including open ones.
+  - [All my trunk-recorder-pro PRs](https://github.com/TrunkRecorder/trunk-recorder-pro/pulls?q=is%3Apr+author%3Akevinb361).
 - [club-3090](https://github.com/noonghunna/club-3090): restore pre-sweep power limits after a
   sweep ([#699](https://github.com/noonghunna/club-3090/pull/699)).
 - [pi-fabric](https://github.com/fabric-runtime/pi-fabric): opt-in Claude session persistence
@@ -97,14 +98,20 @@ measurements on real hardware: x86, Apple Silicon and Raspberry Pi, depending on
 - [bpctl-silicom](https://github.com/ddos-mitigator/bpctl-silicom): make the DKMS source install
   idempotent ([#1](https://github.com/ddos-mitigator/bpctl-silicom/pull/1)).
 
-**OpenRig**, the platform my agent team runs on: I report bugs with reproductions, and the
-handover bug in [#4340](https://github.com/mvschwarz/openrig/issues/4340) is fixed upstream.
-Three of my pull requests are merged: the daemon entry now answers `--help` and `--version`
-([#4338](https://github.com/mvschwarz/openrig/pull/4338)), the handover skill says what a handover
-returns to pending ([#4339](https://github.com/mvschwarz/openrig/pull/4339)), and the `/healthz`
-field table says what the event-loop figures cover
-([#4402](https://github.com/mvschwarz/openrig/pull/4402)).
-[All my OpenRig pull requests](https://github.com/mvschwarz/openrig/pulls?q=is%3Apr+author%3Akevinb361).
+- [OpenRig](https://github.com/mvschwarz/openrig), the platform my agent team runs on, 4 merged:
+  - the daemon entry answers `--help` and `--version` instead of starting a daemon
+    ([#4338](https://github.com/mvschwarz/openrig/pull/4338));
+  - the handover skill says what a handover returns to pending
+    ([#4339](https://github.com/mvschwarz/openrig/pull/4339));
+  - the `/healthz` field table says what the event-loop figures cover
+    ([#4402](https://github.com/mvschwarz/openrig/pull/4402));
+  - `/healthz` reports a recent window for its event-loop figures, not only since-start
+    totals ([#4468](https://github.com/mvschwarz/openrig/pull/4468), from my issue
+    [#4342](https://github.com/mvschwarz/openrig/issues/4342)).
+
+  I also report OpenRig bugs with reproductions; the handover bug in
+  [#4340](https://github.com/mvschwarz/openrig/issues/4340) is fixed upstream.
+  [All my OpenRig pull requests](https://github.com/mvschwarz/openrig/pulls?q=is%3Apr+author%3Akevinb361).
 
 ## How I build
 
