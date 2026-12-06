@@ -19,6 +19,9 @@ Fixes and improvements to projects I use, merged by their maintainers.
 - [OpenRig](https://github.com/mvschwarz/openrig), which my agents run on: 4 pull requests.
   Event-loop reporting in `/healthz`, `--help` and `--version` for the daemon entry, and docs.
   ([Merged pull requests](https://github.com/mvschwarz/openrig/pulls?q=is%3Apr+is%3Amerged+author%3Akevinb361))
+- [community.routeros](https://github.com/ansible-collections/community.routeros): fix interface
+  facts when RouterOS pads indices with extra spaces, tested on CHR with 110 interfaces
+  ([#485](https://github.com/ansible-collections/community.routeros/pull/485)).
 - [club-3090](https://github.com/noonghunna/club-3090): restore power limits after a sweep
   ([#699](https://github.com/noonghunna/club-3090/pull/699)).
 - [pi-fabric](https://github.com/fabric-runtime/pi-fabric): opt-in Claude session persistence
